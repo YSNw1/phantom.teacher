@@ -751,7 +751,8 @@ endif
 ifeq ($(SETUP), binary)
 #   binary stars
     SETUPFILE= setup_binary.f90
-    ANALYSIS= ${SRCNIMHD} utils_summary.o ptmass.o energies.o analysis_common_envelope.f90
+    #ANALYSIS= ${SRCNIMHD} utils_summary.o ptmass.o energies.o analysis_common_envelope.f90
+    ANALYSIS = analysis_stripping.f90
     KNOWN_SETUP=yes
     GRAVITY=yes
 endif
